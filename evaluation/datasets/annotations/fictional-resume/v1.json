@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "document_id": "fictional-resume",
+  "document_sha256": "84a586d35f150061d9dba69eb167c3340fdccc33f061420adda81624da5334de",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "classification",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "unrelated"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Sam Doe — Resume"
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": ""
+}

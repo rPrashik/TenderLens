@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "document_id": "cdac-representative",
+  "document_sha256": "8046f97e6c3757af057b82687029cc9a0ea083b1ab1c93fb75e0ccb7dd8cf226",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "class",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "corrigendum"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "amendments": {
+      "scope": {
+        "kind": "pages",
+        "pages": [
+          1
+        ],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "bid-end",
+          "canonical": "submission_deadline",
+          "attributes": {
+            "operation": {
+              "state": "expected",
+              "values": [
+                "modify"
+              ],
+              "note": ""
+            },
+            "previous_value": {
+              "state": "expected",
+              "values": [
+                "2025-03-25"
+              ],
+              "note": ""
+            },
+            "revised_value": {
+              "state": "expected",
+              "values": [
+                "2025-03-31"
+              ],
+              "note": ""
+            },
+            "scope": {
+              "state": "expected",
+              "values": [
+                "operative"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Bid submission deadline has been extended from 25 March 2025\nto 31 March 2025."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": "Draft transcribed from local source material. Human review pending."
+}

@@ -1,0 +1,280 @@
+{
+  "freeze_version": 2,
+  "dataset_manifest_hash": "fcfb4ef39e29eded1ed414605e667cf6e7c81465a3d195267f3e86b3f841a999",
+  "annotations": {
+    "cutn-original": {
+      "source_sha256": "f8fdbf17ec61b9868498f268f853b49fd1b10f0c0010211aa797f5b95b09b4ab",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "d756604374e5d9b3855a8dbe2bf23673675f16ce3ce65a9ebe9c1d3e46277821"
+    },
+    "cdac-structure": {
+      "source_sha256": "30df77b3953de12be4914fcbcd052609daff03225dbba1d94bd997ea3a789bc5",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "647ac1902f5890166fd04df313be0a71561d19d79dfc61e7f56e38a4d4c087af"
+    },
+    "cdac-historical": {
+      "source_sha256": "3b2a28e94082e9c2764a02bb789e8875c69c57435908a49d51765108edb081d2",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "28750641aca5790c61f6202bc11d6955f99a2b7ff8cede1f9421c609b878ce9b"
+    },
+    "cdac-representative": {
+      "source_sha256": "8046f97e6c3757af057b82687029cc9a0ea083b1ab1c93fb75e0ccb7dd8cf226",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "8d4e9c6e4d08694adc2cb3dffa68b2ee64454197ac87ed093daf91a993beb88e"
+    },
+    "cutn-text": {
+      "source_sha256": "0abac179d64b65600753ab79434f675c229ce2d16fcb3334afb488336ec7ad90",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "95e1c16fff6f14bfafd76efab325c8aa3da641c8507bdebcff5550c29dda4c67"
+    },
+    "eligibility-text": {
+      "source_sha256": "565c826b32c819b1831c1bce2ba0d57433cf62e851c6b71331f75d3e2d4e7186",
+      "split": "development",
+      "status": "draft",
+      "version": 2,
+      "annotation_hash": "8a1166040ebd92980adccc001528e484408a1d3d3bb56bae097bdd08f5c6fd4c"
+    },
+    "interview-guide": {
+      "source_sha256": "50e59f62e0bb3af22ef5516562821457e5496c28109a6548db27cc07188647dc",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "956389db7269a6a9c60414ade436715e9ddb9b75cd15936608610a41a4f03ece"
+    },
+    "calculus-textbook": {
+      "source_sha256": "a46f48e658fb04f7a2355755488efddb02ea458962e1e6d559a731ffdd810660",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "f271f402fa4561163a420e0b6b2b92bae3a5841e89e3bd3ffb60b72bd99653b8"
+    },
+    "fictional-resume": {
+      "source_sha256": "84a586d35f150061d9dba69eb167c3340fdccc33f061420adda81624da5334de",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "4e8f2b68666bb9abf8a0c00719302c49998211c4e73d9d0e8a2e0692c8031ee5"
+    },
+    "procurement-exercise": {
+      "source_sha256": "c5b915a8e94a3d3a9d034fab92f534816e9c12c17cd7578c6b83dc7f459a0f4a",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "049283acce7500f640ddd1ffdb643e4c1aeb4450145e82b6964b8d49a524c5a4"
+    },
+    "turnover-increase": {
+      "source_sha256": "917c1afe915e6e57c5edc8359e3f32b9b8cbeae615e55a9a87a50492425d84b1",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "a44c0a331e1673c412b6b706088f7de3e14d6fa0e912281ab6d7d6fc68b820fa"
+    },
+    "turnover-reduction": {
+      "source_sha256": "39de67898ebeeec87bff930cf7baeff41e1b2046bf931af3e3781cbd5238a303",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "a82da3ea56efb9ce3c062fe1df5ab1f4d6c88183dc85028ea63bc27cee712abc"
+    },
+    "add-certification": {
+      "source_sha256": "612c23d8f3814cc30c6e1b9ed8bdc033705030946df60a37efb87bf17dded7ba",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "955b1da1c22a9ca1598c665939c1f351f15bbb5395978395325f650627240e1c"
+    },
+    "remove-certificate": {
+      "source_sha256": "0b6c3c1605a0b10ba8ae02b2fa10ebdc8190a393b56d290aa1b8bd7ccaa30db2",
+      "split": "development",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "d22d8ee7b8092cb2198a6edd70e1e829ffecb94eae3683d9b22252c632cb39ed"
+    },
+    "synthetic-evidence": {
+      "source_sha256": "8d5d2d3776f72fe3524545591025ef089ab1b3cd9548419417924edb6349bed4",
+      "split": "development",
+      "status": "draft",
+      "version": 2,
+      "annotation_hash": "9609c7f139ff2b6753f22884a0728239788dc2ea72e959440bbf02e9623bd977"
+    },
+    "iim-lucknow-amc": {
+      "source_sha256": "cfd246805785779f8f867ce69e65e2450ffe04f210f3d71aa5299bc63efb5b74",
+      "split": "validation",
+      "status": "partially_reviewed",
+      "version": 4,
+      "annotation_hash": "dca30ad028305075f8d9e63c618cd955e68254194f14222735da2116f564d231"
+    },
+    "pec-computer-amc": {
+      "source_sha256": "4ff4708bef13d4cdb8e4de995f4f38cbd6aa242a8a7d813629b485fab97779b9",
+      "split": "held_out_test",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "684a02c8c73b59b352be2f263e2fe8225bc81c643324dc7ff25a85c0923d513b"
+    },
+    "tnpsc-website": {
+      "source_sha256": "df7963e16fe11aee557e5de2990bdf01f9c04cbcda9081030726ded6773af6cd",
+      "split": "held_out_test",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "243be2f6a004b135dcdd6131695ad855713c84e3b01b24a9e02bff9aed8a3d94"
+    },
+    "peso-cloud-migration": {
+      "source_sha256": "8505bf98acf843293e6c2a780546d58a9388ec0dc16e235d5526df2b0078005a",
+      "split": "held_out_test",
+      "status": "draft",
+      "version": 1,
+      "annotation_hash": "efee3722914c212c91fb40df5d66d994c3b11cdd6ab59ff8261608dd13fa8ed0"
+    }
+  },
+  "normalization": "structure-v1",
+  "matcher": "semantic-v2.1",
+  "structured_metric": "material-v1",
+  "model": {
+    "name": "qwen2.5:7b",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "quantization": "Q4_K_M",
+    "ollama_version": "0.40.22",
+    "resident_before_benchmark": true,
+    "resident_vram_bytes": 4097394605
+  },
+  "python": "3.12.10",
+  "dependency_versions": {
+    "PyMuPDF": "2.2",
+    "pydantic": "2.14.4",
+    "ollama": "0.6.5",
+    "fastapi": "0.168.0",
+    "pytest": "9.2.0",
+    "streamlit": "1.68.0",
+    "httpx": "0.29.0",
+    "matplotlib": "3.11.2"
+  },
+  "prompts": {
+    "llm_only_schema_and_prompt": "f056f3187cd0788c6c4999d9c2e981bbc1dc7112eea452d746d9c276131fe999",
+    "hybrid_eligibility": "0b0a2fc2755935fb2803fbb9fa6bcb16d8fb5eb9ea0780d4339d1f38d83d1a94",
+    "classification": "0d34630c0c5a14785efe608220aabbc2d1f4d79e29220f08619e3a232e7d634f"
+  },
+  "configuration": {
+    "model_identifier": "qwen2.5:7b",
+    "temperature": 0,
+    "live_comparable": {
+      "context_tokens": 8192,
+      "output_tokens": 1400,
+      "timeout_seconds": 100,
+      "llm_only_retries": 0,
+      "seed": 42,
+      "hybrid_budget": {
+        "input_bytes": 4200,
+        "output_tokens": 360,
+        "max_clauses": 4,
+        "max_retries": 8,
+        "max_depth": 3
+      }
+    },
+    "controlled_cache": [
+      "cold",
+      "warm"
+    ],
+    "controlled_repetitions_per_cache": 3,
+    "pipeline_cache": "cold",
+    "pipeline_repetitions": 1,
+    "quality_sample": "First cold attempt per document for comparison",
+    "phase_3c7": "Rules-only replay of the preserved exposed 24-case challenge, IIM and CUTN"
+  },
+  "metric_definitions": {
+    "identity": "One-to-one semantic-v2.1; incomplete page scopes do not score precision.",
+    "strict": "Material annotated fields compared with the legacy equality and explicit evidence alignment.",
+    "fully_correct": "An identified reviewed item with all material applicable fields correct and grounded aligned evidence.",
+    "decision_correctness": "Agreements over supplied independent outcome labels only.",
+    "synthetic": "Frozen authored cases reported separately. They are not human-reviewed public tenders."
+  },
+  "extraction_fingerprints": {
+    "amendment_comparison.py": "20dbaf07ef81903b02126268f002dac61e158b713708a6ab1faf6d2f05e22175",
+    "amendment_impact.py": "e4635eb92371a87f6373b9e9a711d1601dea7dfff9109010802f2b9ea3863762",
+    "amendment_reassessment.py": "3e4f37bbd2ea16394e1c53322d7ff095b1e13efd22bbcd43ec3512bef0fe7a30",
+    "amendment_ui.py": "55634959e22734538d2bf29520c8abe1c94f6646ce193cc22c46d503e5b18831",
+    "app.py": "7efe2d15c1ce50109352827a9ccad85fc768b148e013cd069cadc8071fe561cf",
+    "assessment_engine.py": "5d652dc58141834cc77f29b252be9155d386e75c479ed8dc2c334739d8c46ab6",
+    "assessment_rules.py": "80cad754ced870be5438c135631c5f153324bd02cb1899efc7c1b3fef1ca9e2b",
+    "assessment_store.py": "f082818d14301a0feb9c14d349a785b561253be43da8c7fdf5565b6eaef66db6",
+    "company_demo.py": "def985e643c3e39891e4a030ceca394e7dab8c3b9f48e4e829b5f9c792f2fd2b",
+    "company_models.py": "5de7e868db73f8e68e7962579d1926496c1926e126b6d6292e9d3a33020d8c62",
+    "company_store.py": "44c6767c3ff188944cc35dfadfe1a984376ba79d728c76801462a9a092c6e4f6",
+    "corrigendum_sources.py": "7272ae5d00efe6060f420536adc38c51b8295051eb13e624a36ff3ed03304978",
+    "database.py": "c4313cea51374d1535ae13fba908013952c805a0f45196efdeb9725f76d18a4c",
+    "document_readiness.py": "269e5a895ca7f7e6dcf5e55045d19daf113374de78d037375dbe5a771d9eee3f",
+    "document_requirements.py": "38efc00b2f214cd799e799992444645cfe12c0f8a62cd5ea8e40609061ed4ad4",
+    "eligibility.py": "8526db1c1e13f729790bf950736e3ff11e9536b5a6a659481b6dd163ca71a22e",
+    "eligibility_context.py": "24cc04cd1879e3387c4e4639fb4a3ae867404377420965b69f49daa26ac9c050",
+    "eligibility_hybrid.py": "f5921b18df0d97cb32161e6e0f365f85536aef1e3751404fd8241cc0b4c019fe",
+    "eligibility_store.py": "e72cb903788b8916ba0dff75d99af49af7a994a102079191583dc03cb5d6dbba",
+    "evidence_validator.py": "87ffb9a26dc303072e8d2bb2c25d09325fcdf292b9f7127a5b399d637611fb3c",
+    "field_normalization.py": "5d09b50cdff5ed812cffd366e77cc61010997e116ddd52371661ead0830345ef",
+    "llm_extractor.py": "124d0021b28baeea6b73c849d98a759f7e9b335b0d6ccf898c05c6ec561cb889",
+    "pdf_ingestion.py": "af8e3c8804ee531dd82bcc3c7ffa2d364fb43f5a4b18d63584509116a9b515ac",
+    "persistence_ui.py": "0028a341f6b24362ab06c63feaca606f469b4271e4838bd9a54d9c918ca2a3c6",
+    "qualification_reliability.py": "113035df4926e41e9d66a856a5200d52ed79057a77c36ff6664d80bb62a224b2",
+    "qualification_sections.py": "0525a09f30175b37317b5ed9d8c0673b23b66ed771f5e993935d42a28aa7999c",
+    "readiness_store.py": "5b74609f397089e251b247e9c1dccb4c5e877a20629858d5b3e0dac009ff4147",
+    "requirement_amendments.py": "d711be489149a68e9682cb5130065b2e3a77ee3374b2e4f0ba12b6f1e3392897",
+    "requirement_ontology.py": "61898f68fd9b8d247881d4ff5818a927d5b2cb2df0ac0ed076d80f5fe36a7718",
+    "requirement_structure.py": "31e60305d785882d84c2302e76133a6ab5578452ae0feb2ce422cafa542c4c8e",
+    "requirements.txt": "5d08390e5fb9e83f8be6e6718fab6f522cc698cd9587c4bd6c3ecbc45cc8bbd5",
+    "schemas.py": "26a74a26cd087463c0bf829de2445db076e14dc765ecf023a7213c2f8c23ef08",
+    "table_cache.py": "73497c2e59012b0d4b77e93d01bac8f0d595d6950c455996ced4333f668ba972",
+    "tender_api/__init__.py": "05eca579e1df0bdc99914e623d2fe0ca3fc72192e1fc07f0e72451416f99ec5f",
+    "tender_api/assessments.py": "88d08cc1191d698a94e6d9c239710b29b42870bf45a3553f08d906fe36211a31",
+    "tender_api/company.py": "227c3e799672187240968011087bdf3f4829583914abd392f66c0dd8b8c463db",
+    "tender_api/documents.py": "988386891b2be90c2a60c5ccda3893b96eb8a72a5ca9c756bfc78a39ad783924",
+    "tender_api/eligibility.py": "c681110fb05cc3748bbf1f34fd2850f673b4bd1bf79f6d755103d4eb8c626baa",
+    "tender_api/impact.py": "536ba93474d42a0577e31f91acafeb96d47d7288be907667ca961b5ac32b685a",
+    "tender_api/main.py": "bf01b831d4af7507e0a025126e85740a61ecb615220a7d480c706ee3bee3ec29",
+    "tender_api/models.py": "055f504c26bbc063bd6f282751fd60aa89b5ce6ee488dc9d3af909230ea7f6bc",
+    "tender_api/readiness.py": "5cb155e1ca8fde43b21d9d23e0d0ae81dd2552ad6de550e6a84c2b966ef553e0",
+    "tender_api/services.py": "e11fa693e3dd9762b8f128c3e37e3bc9368640e9d77dfb10159e521f71239ffa",
+    "tender_api/workspace.py": "2f2e55d5fba5824107fe1e4e12a5fb2d36b1c252ddd19c64712e39364bfdc007",
+    "tender_metadata.py": "f98ddad09add06c33d48e59a9f92d24f9a384b74f20fb35f5805d133f1b74a95",
+    "tender_workflow.py": "36e545f421db40f28ac1051cefd99fea9c091399573fcd4590640c4ac5ec4a8d",
+    "workflow_ui.py": "5e61382f026b36d82169dc3261ed650c0a75577a0f0ff07181d766c44161401c"
+  },
+  "evaluation_fingerprints": {
+    "evaluation/__init__.py": "953f2a42508bd58299a18d3c898ae4918ce94451778d5da54217eba802ae4f54",
+    "evaluation/annotations.py": "eb0a98b0c1997246dc069e254e674e5c15510d1a0a9f938a4bb45daf8a3e49a9",
+    "evaluation/benchmark.py": "55f3673c5b82747a9828362ee823f794ae80e9cfe975aa9ab6994bba195955f7",
+    "evaluation/benchmark_reporting.py": "3a7c044c1b88d534c130afba3c7bd6d99e12c4c718ed13eeb898a3b77bc4bc7f",
+    "evaluation/cli.py": "5bec7f9c4ece54319376f384975fd90b6802b00f987e96874cfbb07202a4a6c5",
+    "evaluation/dataset.py": "f96e3b6fa49142f3fa9481b0d4b1068f80df9c74eac7bbf401babb1c42fc24f2",
+    "evaluation/datasets/synthetic-structure-challenge.json": "b08cedfa0e8ed827a9cc357adef5d82b084e92d052c7d4b600a2fc20bb30f30d",
+    "evaluation/freeze.py": "60e48df8a14ce307bfdf33bb384ea07a5160b0d9cd5dbd1348775b61ad26717c",
+    "evaluation/investigation.py": "be53b63f21a31e7e44425233376300637a17a2b0802f71ebfcbfd7c383950f64",
+    "evaluation/llm_baseline.py": "2a52fd8701f03f7b3395019f0872594c11f4f7882e37c551679f49132cf54d0a",
+    "evaluation/matching.py": "1ae97bb44437451297218f1374dfa18c60a17064edfcc6751c70de26e07ecec2",
+    "evaluation/metrics.py": "76280ff53de588c185dfdc746a2361288aa4eb53b2f9504b51e353df6d78160a",
+    "evaluation/preparation.py": "bab0be76b794dfd769e0e5e1dcabbcdd3a1e61dee96f780f55b2d4e38892c9b1",
+    "evaluation/reporting.py": "dbf699c3279f051658ef4abdec8cac7f3f64728a558da30e990c4c4f83add4f8",
+    "evaluation/runner.py": "0fc2e74a4b64f06e0b3b5c79299a9d8332b0473285fb821db4dca271a19744b4",
+    "evaluation/schemas.py": "3b93e6aa2352ad184989981bf62d9ef19afecf39178b753417a0ef2806a603bd",
+    "evaluation/section_scope.py": "01885e608011a772fec4b3d636a03496e9d467fa6c40942459e7b06aa0f1946d",
+    "evaluation/stages.py": "2e58bc14160485877ec3dc2d7c219ff4ce18c3dc5b4e4acd40855f0c9de4642e",
+    "evaluation/structured_accuracy.py": "47d0e9e7c5fffc0ae7a207d30d04e23a4eb36c4a8325fc84f2a294004939ee61",
+    "evaluation/validation_reports/generalization.py": "06527d15d1ba01c40867515733169456881581c4d48e6254de584d42214ead2d",
+    "evaluation/validation_reports/iim.py": "0284c4f36f8acaa49c442dcf9896df90d162a07689e51173c45f18f04f015c56",
+    "evaluation/validation_reports/release.py": "36d41be28d996ae07d7e20c887c3f6fae9c80b26e2c9167ba93cf6c8bc6ef211",
+    "evaluation/validation_reports/structured.py": "f4fcc27ea87ca64e6586efcdf1203fb0660a5392d0cc19f5483df03683c10ee6",
+    "tests/test_assessment.py": "0f89db7db52a65aed3d356c361b4cbb8609cc8093c98cbd1c65f2629b7450a5d",
+    "tests/test_requirement_structure.py": "84f22af37ac71fc278eaafa3b3e4f61ee2aa005cbdf589a10255cd686abc6eba",
+    "tests/test_qualification_release.py": "e97c720032758b00c74a59760c3bfce292f555593bf823f08c59d61a650a748a"
+  },
+  "release": "phase3c7",
+  "cache_version": "eligibility-grid-2",
+  "frozen_challenge_sha256": "b08cedfa0e8ed827a9cc357adef5d82b084e92d052c7d4b600a2fc20bb30f30d"
+}

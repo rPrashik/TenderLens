@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "document_id": "cutn-text",
+  "document_sha256": "0abac179d64b65600753ab79434f675c229ce2d16fcb3334afb488336ec7ad90",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "class",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "tender"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "eligibility": {
+      "scope": {
+        "kind": "pages",
+        "pages": [
+          1
+        ],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "registration",
+          "canonical": "Firm or company registration",
+          "attributes": {
+            "category": {
+              "state": "expected",
+              "values": [
+                "legal"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "required"
+              ],
+              "note": ""
+            },
+            "mandatory_status": {
+              "state": "expected",
+              "values": [
+                "mandatory"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The firm/company must be registered as a firm or as a company with the Registrar of Firms or Registrar of Companies."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "trade",
+          "canonical": "Trade experience",
+          "attributes": {
+            "category": {
+              "state": "expected",
+              "values": [
+                "experience"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "greater_than"
+              ],
+              "note": ""
+            },
+            "numeric_value": {
+              "state": "expected",
+              "values": [
+                "3"
+              ],
+              "note": ""
+            },
+            "unit": {
+              "state": "expected",
+              "values": [
+                "years"
+              ],
+              "note": ""
+            },
+            "measurement_period": {
+              "state": "expected",
+              "values": [
+                "as on 31.03.2016"
+              ],
+              "note": ""
+            },
+            "mandatory_status": {
+              "state": "expected",
+              "values": [
+                "mandatory"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The firm/company should be in existence for over 3 years in the trade as on 31.03.2016\nwith maintenance turnover of more than Rs. 30 lakh per annum during the last 3 years ending 31st March 2016."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "maintenance-turnover",
+          "canonical": "Maintenance turnover",
+          "attributes": {
+            "category": {
+              "state": "expected",
+              "values": [
+                "financial"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "greater_than"
+              ],
+              "note": ""
+            },
+            "numeric_value": {
+              "state": "expected",
+              "values": [
+                "3000000"
+              ],
+              "note": ""
+            },
+            "currency": {
+              "state": "expected",
+              "values": [
+                "INR"
+              ],
+              "note": ""
+            },
+            "measurement_period": {
+              "state": "expected",
+              "values": [
+                "per annum during the last 3 years ending 31st March 2016"
+              ],
+              "note": ""
+            },
+            "mandatory_status": {
+              "state": "expected",
+              "values": [
+                "mandatory"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The firm/company should be in existence for over 3 years in the trade as on 31.03.2016\nwith maintenance turnover of more than Rs. 30 lakh per annum during the last 3 years ending 31st March 2016."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "equipment",
+          "canonical": "Previous maintenance experience",
+          "attributes": {
+            "category": {
+              "state": "expected",
+              "values": [
+                "experience"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "greater_than_or_equal"
+              ],
+              "note": ""
+            },
+            "numeric_value": {
+              "state": "expected",
+              "values": [
+                "100"
+              ],
+              "note": ""
+            },
+            "unit": {
+              "state": "expected",
+              "values": [
+                "computers"
+              ],
+              "note": ""
+            },
+            "measurement_period": {
+              "state": "expected",
+              "values": [
+                "per year in each Department/PSU"
+              ],
+              "note": ""
+            },
+            "aggregation_method": {
+              "state": "expected",
+              "values": [
+                "each Department/PSU"
+              ],
+              "note": ""
+            },
+            "mandatory_status": {
+              "state": "expected",
+              "values": [
+                "mandatory"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The firm/company should have a previous experience in maintenance of such equipments\nwith Government Department/Public Sector Undertaking in Delhi of maintaining not less\nthan 100 computers per year in each Department/PSU."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "onsite",
+          "canonical": "On-site maintenance expertise",
+          "attributes": {
+            "category": {
+              "state": "expected",
+              "values": [
+                "technical"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "required"
+              ],
+              "note": ""
+            },
+            "mandatory_status": {
+              "state": "expected",
+              "values": [
+                "mandatory"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The firm/company must have expertise in on-site maintenance and repair of computers,\nprinters, peripherals and other hardware parts and accessories."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": "Draft transcribed from local source material. Human review pending."
+}

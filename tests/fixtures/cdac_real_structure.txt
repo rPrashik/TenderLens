@@ -1,0 +1,63 @@
+Centre for Development of Advanced Computing (C-DAC)
+Date change corrigendum
+Reference Number: C-DAC/GPU/01/2026
+Tender ID: 2026_DIT_929273_1
+Title: RFE for Empanelment of AI Service Providers for provisioning of AI Compute Services
+This Corrigendum is being published to modify the dates as follows:
+Description|Existing date|Revised date
+Bid submission end date/time|09-12-2026 / 3.30 PM|22-12-2026 / 3.30 PM
+Bid opening date / time|10-12-2026 / 4.00 PM|23-12-2026 / 4.00 PM
+All other terms and conditions remain same.
+=== PAGE ===
+eProcurement System Government of India
+Published Corrigendum Details
+Date : 08-Dec-2026 02:57 PM
+Tender ID : 2026_DIT_929273_1
+Corrigendum:5
+Published Date
+Date change_5
+08-Dec-2026 02:55 PM
+Critical Dates
+Bid Opening Date
+23-Dec-2026 04:00 PM
+Bid Submission End Date
+22-Dec-2026 03:30 PM
+Corrigendum:4
+Date change_4
+19-Nov-2026 05:39 PM
+Critical Dates
+Bid Opening Date
+05-Dec-2026 04:00 PM
+Bid Submission End Date
+04-Dec-2026 03:30 PM
+Corrigendum:3
+Date change_3
+10-Nov-2026 03:56 PM
+Critical Dates
+Bid Opening Date
+01-Dec-2026 04:00 PM
+Bid Submission End Date
+30-Nov-2026 03:30 PM
+Corrigendum:2
+=== PAGE ===
+Date change_2
+27-Oct-2026 02:37 PM
+Critical Dates
+Bid Opening Date
+14-Nov-2026 04:00 PM
+Bid Submission End Date
+13-Nov-2026 03:30 PM
+Corrigendum:1
+Date change
+13-Oct-2026 03:35 PM
+Critical Dates
+Bid Opening Date
+30-Oct-2026 04:00 PM
+Bid Submission End Date
+29-Oct-2026 03:30 PM
+Details Before Corrigendum
+Critical Dates
+Bid Opening Date
+30-Oct-2026 04:00 PM
+Bid Submission End Date
+29-Oct-2026 03:30 PM

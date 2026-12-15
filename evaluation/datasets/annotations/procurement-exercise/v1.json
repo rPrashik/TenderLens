@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "document_id": "procurement-exercise",
+  "document_sha256": "c5b915a8e94a3d3a9d034fab92f534816e9c12c17cd7578c6b83dc7f459a0f4a",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "classification",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "unrelated"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Procurement textbook"
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": ""
+}

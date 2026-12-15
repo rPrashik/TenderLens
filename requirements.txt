@@ -1,0 +1,8 @@
+PyMuPDF==2.2
+streamlit==1.68.0
+pytest==9.2.0
+ollama==0.6.5
+pydantic==2.14.4
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34

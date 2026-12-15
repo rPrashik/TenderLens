@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "document_id": "add-certification",
+  "document_sha256": "612c23d8f3814cc30c6e1b9ed8bdc033705030946df60a37efb87bf17dded7ba",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "classification",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "corrigendum"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Synthetic corrigendum"
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "amendments": {
+      "scope": {
+        "kind": "criteria",
+        "pages": [],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "add-certification",
+          "canonical": "Certification",
+          "attributes": {
+            "operation": {
+              "state": "expected",
+              "values": [
+                "add"
+              ],
+              "note": ""
+            },
+            "revised_value": {
+              "state": "expected",
+              "values": [
+                "The bidder must hold valid ISO 27001 certification."
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Clause 8: Add Certification: The bidder must hold valid ISO 27001 certification."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": ""
+}

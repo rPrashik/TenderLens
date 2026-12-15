@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "document_id": "turnover-increase",
+  "document_sha256": "917c1afe915e6e57c5edc8359e3f32b9b8cbeae615e55a9a87a50492425d84b1",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "classification",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "corrigendum"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Synthetic corrigendum"
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "amendments": {
+      "scope": {
+        "kind": "criteria",
+        "pages": [],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "turnover-increase",
+          "canonical": "Annual turnover",
+          "attributes": {
+            "operation": {
+              "state": "expected",
+              "values": [
+                "modify"
+              ],
+              "note": ""
+            },
+            "previous_value": {
+              "state": "expected",
+              "values": [
+                "greater than INR 30 lakh"
+              ],
+              "note": ""
+            },
+            "revised_value": {
+              "state": "expected",
+              "values": [
+                "greater than INR 50 lakh"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Clause 1: Annual turnover: Previous: greater than INR 30 lakh; Revised: greater than INR 50 lakh."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": ""
+}

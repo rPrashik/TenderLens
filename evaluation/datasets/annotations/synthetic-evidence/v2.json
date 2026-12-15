@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "document_id": "synthetic-evidence",
+  "document_sha256": "8d5d2d3776f72fe3524545591025ef089ab1b3cd9548419417924edb6349bed4",
+  "version": 2,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "documents": {
+      "scope": {
+        "kind": "criteria",
+        "pages": [],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "incorporation",
+          "canonical": "incorporation",
+          "attributes": {
+            "category": {
+              "state": "expected",
+              "values": [
+                "company_registration"
+              ],
+              "note": ""
+            },
+            "mandatory": {
+              "state": "expected",
+              "values": [
+                "mandatory"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "1. The bidder shall submit an incorporation certificate."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "assessment": {
+      "scope": {
+        "kind": "criteria",
+        "pages": [],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "no-financial-records",
+          "canonical": "E-001",
+          "attributes": {
+            "outcome": {
+              "state": "expected",
+              "values": [
+                "insufficient_information"
+              ],
+              "note": ""
+            },
+            "evidence_readiness": {
+              "state": "expected",
+              "values": [
+                "missing"
+              ],
+              "note": ""
+            },
+            "reference_date": {
+              "state": "expected",
+              "values": [
+                "2016-03-31"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Maintenance turnover must be greater than INR 30 lakh per annum."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "readiness": {
+      "scope": {
+        "kind": "criteria",
+        "pages": [],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "no-certificate",
+          "canonical": "1",
+          "attributes": {
+            "status": {
+              "state": "expected",
+              "values": [
+                "missing"
+              ],
+              "note": ""
+            },
+            "missing_periods": {
+              "state": "expected",
+              "values": [
+                []
+              ],
+              "note": ""
+            },
+            "missing_evidence": {
+              "state": "expected",
+              "values": [
+                true
+              ],
+              "note": ""
+            },
+            "requires_review": {
+              "state": "expected",
+              "values": [
+                false
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "1. The bidder shall submit an incorporation certificate."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": ""
+}

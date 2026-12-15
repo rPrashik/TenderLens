@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "document_id": "remove-certificate",
+  "document_sha256": "0b6c3c1605a0b10ba8ae02b2fa10ebdc8190a393b56d290aa1b8bd7ccaa30db2",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "classification",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "corrigendum"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Synthetic corrigendum"
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "amendments": {
+      "scope": {
+        "kind": "criteria",
+        "pages": [],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "remove-certificate",
+          "canonical": "incorporation certificate",
+          "attributes": {
+            "operation": {
+              "state": "expected",
+              "values": [
+                "remove"
+              ],
+              "note": ""
+            },
+            "previous_value": {
+              "state": "expected",
+              "values": [
+                "1. The bidder shall submit an incorporation certificate."
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Clause 1: Remove incorporation certificate: 1. The bidder shall submit an incorporation certificate."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": ""
+}

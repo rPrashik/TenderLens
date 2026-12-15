@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "document_id": "cdac-structure",
+  "document_sha256": "30df77b3953de12be4914fcbcd052609daff03225dbba1d94bd997ea3a789bc5",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "class",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "corrigendum"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "amendments": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "bid-end",
+          "canonical": "submission_deadline",
+          "attributes": {
+            "operation": {
+              "state": "expected",
+              "values": [
+                "modify"
+              ],
+              "note": ""
+            },
+            "previous_value": {
+              "state": "expected",
+              "values": [
+                "2026-12-09T15:30:00"
+              ],
+              "note": ""
+            },
+            "revised_value": {
+              "state": "expected",
+              "values": [
+                "2026-12-22T15:30:00"
+              ],
+              "note": ""
+            },
+            "scope": {
+              "state": "expected",
+              "values": [
+                "operative"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Bid submission end date/time|09-12-2026 / 3.30 PM|22-12-2026 / 3.30 PM"
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "bid-open",
+          "canonical": "bid_opening_datetime",
+          "attributes": {
+            "operation": {
+              "state": "expected",
+              "values": [
+                "modify"
+              ],
+              "note": ""
+            },
+            "previous_value": {
+              "state": "expected",
+              "values": [
+                "2026-12-10T16:00:00"
+              ],
+              "note": ""
+            },
+            "revised_value": {
+              "state": "expected",
+              "values": [
+                "2026-12-23T16:00:00"
+              ],
+              "note": ""
+            },
+            "scope": {
+              "state": "expected",
+              "values": [
+                "operative"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Bid opening date / time|10-12-2026 / 4.00 PM|23-12-2026 / 4.00 PM"
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "portal-history",
+          "canonical": "submission_deadline",
+          "attributes": {
+            "scope": {
+              "state": "expected",
+              "values": [
+                "historical"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Bid Submission End Date\n04-Dec-2026 03:30 PM"
+            }
+          ],
+          "state": "unresolved",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": "Draft transcribed from local source material. Human review pending."
+}

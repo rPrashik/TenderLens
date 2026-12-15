@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "document_id": "eligibility-text",
+  "document_sha256": "565c826b32c819b1831c1bce2ba0d57433cf62e851c6b71331f75d3e2d4e7186",
+  "version": 1,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "class",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "tender"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": "Draft transcribed from local source material. Human review pending."
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "document_id": "eligibility-text",
+  "document_sha256": "565c826b32c819b1831c1bce2ba0d57433cf62e851c6b71331f75d3e2d4e7186",
+  "version": 2,
+  "status": "draft",
+  "reviewer": null,
+  "reviewed_at": null,
+  "tasks": {
+    "classification": {
+      "scope": {
+        "kind": "document",
+        "pages": [],
+        "sections": [],
+        "complete": true
+      },
+      "items": [
+        {
+          "id": "class",
+          "canonical": "document_type",
+          "attributes": {
+            "document_type": {
+              "state": "expected",
+              "values": [
+                "tender"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    },
+    "eligibility": {
+      "scope": {
+        "kind": "pages",
+        "pages": [
+          1
+        ],
+        "sections": [],
+        "complete": false
+      },
+      "items": [
+        {
+          "id": "turnover-1",
+          "canonical": "Total turnover",
+          "attributes": {
+            "numeric_value": {
+              "state": "expected",
+              "values": [
+                100000000
+              ],
+              "note": ""
+            },
+            "currency": {
+              "state": "expected",
+              "values": [
+                "INR"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "at_least"
+              ],
+              "note": ""
+            },
+            "measurement_period": {
+              "state": "expected",
+              "values": [
+                "last financial year"
+              ],
+              "note": ""
+            },
+            "aggregation_method": {
+              "state": "expected",
+              "values": [
+                "annual"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "1. The bidder must have minimum annual turnover of at least INR 10 crore in the last financial year."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "turnover-2",
+          "canonical": "Total turnover",
+          "attributes": {
+            "numeric_value": {
+              "state": "expected",
+              "values": [
+                5000000
+              ],
+              "note": ""
+            },
+            "currency": {
+              "state": "expected",
+              "values": [
+                "INR"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "at_least"
+              ],
+              "note": ""
+            },
+            "measurement_period": {
+              "state": "expected",
+              "values": [
+                "three financial years"
+              ],
+              "note": ""
+            },
+            "aggregation_method": {
+              "state": "expected",
+              "values": [
+                "average"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "2. The bidder must have average annual turnover of at least Rs. 50 lakh over three financial years."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        },
+        {
+          "id": "turnover-3",
+          "canonical": "Total turnover",
+          "attributes": {
+            "numeric_value": {
+              "state": "expected",
+              "values": [
+                10000000
+              ],
+              "note": ""
+            },
+            "currency": {
+              "state": "expected",
+              "values": [
+                "INR"
+              ],
+              "note": ""
+            },
+            "operator": {
+              "state": "expected",
+              "values": [
+                "at_least"
+              ],
+              "note": ""
+            },
+            "measurement_period": {
+              "state": "expected",
+              "values": [
+                "last three years"
+              ],
+              "note": ""
+            },
+            "aggregation_method": {
+              "state": "expected",
+              "values": [
+                "each year"
+              ],
+              "note": ""
+            }
+          },
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "3. The bidder must have turnover of at least INR 1,00,00,000 in each financial year of the last three years."
+            }
+          ],
+          "state": "expected",
+          "reviewed": false
+        }
+      ],
+      "reviewed": false
+    }
+  },
+  "notes": "Draft transcribed from local source material. Human review pending."
+}

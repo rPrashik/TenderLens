@@ -1,0 +1,129 @@
+{
+  "assessment": {
+    "criteria": [
+      {
+        "requirement_type": "eligibility_criterion",
+        "category": "financial",
+        "criterion_name": "Maintenance turnover",
+        "original_requirement": "Maintenance turnover must be greater than INR 30 lakh per annum.",
+        "subject": null,
+        "operator": "greater_than",
+        "original_numeric_value": null,
+        "text_value": null,
+        "measurement_period": "per annum during the last 3 financial years ending 31 March 2016",
+        "aggregation_method": null,
+        "mandatory_status": "mandatory",
+        "applicability_conditions": [],
+        "exemptions": [],
+        "logical_group": null,
+        "clause_reference": null,
+        "evidence_quotes": [
+          {
+            "page": 1,
+            "quote": "Maintenance turnover must be greater than INR 30 lakh per annum.",
+            "source": "text"
+          }
+        ],
+        "provenance": "llm",
+        "criterion_id": "E-001",
+        "normalized_requirement": "Maintenance turnover must be greater than INR 30 lakh per annum.",
+        "numeric_value": "3000000",
+        "numeric_upper_bound": null,
+        "unit": null,
+        "currency": "INR",
+        "frequency": null,
+        "section_heading": null,
+        "source_pages": [
+          1
+        ],
+        "verification_status": "verified",
+        "review_reason": null
+      }
+    ],
+    "facts": [
+      {
+        "id": 1,
+        "kind": "identity",
+        "data": {}
+      }
+    ],
+    "links": [],
+    "status": "complete",
+    "summary": {},
+    "document_id": 1,
+    "tender": {
+      "submission_deadline": "2017-03-01"
+    },
+    "analysis": {
+      "metadata": {
+        "bid_submission_deadline": "2017-03-01"
+      },
+      "metadata_evidence": {
+        "bid_submission_deadline": {
+          "status": "verified"
+        }
+      }
+    }
+  },
+  "readiness": {
+    "requirements": [
+      {
+        "key": "incorporation",
+        "category": "company_registration",
+        "name": "Incorporation certificate",
+        "wording": "The bidder shall submit an incorporation certificate.",
+        "clause_reference": "1.",
+        "mandatory": "mandatory",
+        "stage": "bid_submission",
+        "periods": [],
+        "period_condition": null,
+        "authority": null,
+        "signature": null,
+        "attestation": null,
+        "certification": null,
+        "validity_required": null,
+        "validity_condition": null,
+        "standard": null,
+        "scope": null,
+        "context_required": false,
+        "format": null,
+        "conditions": [],
+        "exemptions": [],
+        "alternatives": [
+          "incorporation"
+        ],
+        "alternative_mode": null,
+        "tender_specific": false,
+        "citations": [
+          {
+            "page": 1,
+            "quote": "The bidder shall submit an incorporation certificate.",
+            "method": "text",
+            "table_row": null
+          }
+        ],
+        "verification_status": "verified",
+        "review_reason": null,
+        "eligibility_criterion_id": null,
+        "semantic_key": "55fe5b6c3baab4a9d93e871679417691934fff9abf5623e23277d0e76c38020e",
+        "id": 1
+      }
+    ],
+    "evidence": [],
+    "facts": [],
+    "decisions": {},
+    "reviews": {},
+    "coverage": "complete",
+    "deadline": "2017-03-01",
+    "analysis": {
+      "metadata": {
+        "bid_submission_deadline": "2017-03-01"
+      },
+      "metadata_evidence": {
+        "bid_submission_deadline": {
+          "status": "verified"
+        }
+      }
+    }
+  }
+}
