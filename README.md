@@ -75,6 +75,8 @@ Open `http://127.0.0.1:5173`. To serve the built frontend from FastAPI, run `npm
 
 ## Testing and evaluation
 
+For a hosted portfolio demo, see the [Vercel Hobby setup](docs/vercel.md). It serves the React workspace with fictional records and optional server-side Groq sample analysis. The local setup above supports private documents and approval workflows.
+
 The regression suite covers PDF ingestion, eligibility, evidence, amendment transactions, persistence and browser workflows. The Playwright suite uses isolated fixtures and a deterministic substitute for Ollama responses. Run the suites using the [test commands](docs/setup.md#tests).
 
 The historical Phase 3C.7 rules-only replay passed **14 of 24** previously exposed synthetic structure cases. Two separate document regressions measured specific reviewed sections. Independent held-out evaluation is pending reviewer approval and a reviewed annotation lock. See [evaluation methodology and results](docs/evaluation.md).

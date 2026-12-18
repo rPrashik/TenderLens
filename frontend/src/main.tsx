@@ -6,6 +6,7 @@ import '@fontsource-variable/inter'
 import '@fontsource/ibm-plex-mono/400.css'
 import './styles.css'
 import { Shell } from './shell'
+import { HelpCenter } from './onboarding'
 import { Empty, ToastProvider } from './ui'
 
 const Dashboard = lazy(() => import('./tenders').then(module => ({default: module.Dashboard})))
@@ -44,6 +45,7 @@ createRoot(document.getElementById('root')!).render(
       <Route path="alerts" element={<Alerts />} />
       <Route path="history" element={<History />} />
       <Route path="documents" element={<Documents />} />
+      <Route path="help" element={<HelpCenter />} />
       <Route path="dashboard" element={<Navigate to="/" replace />} />
       <Route path="*" element={<Empty title="Page not found" actions={<Link className="button" to="/">Return to dashboard</Link>} />} />
     </Route>

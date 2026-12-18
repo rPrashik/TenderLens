@@ -3,7 +3,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { ChevronLeft, ChevronRight, FileText, Minus, Plus, ScanLine, UploadCloud } from 'lucide-react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { request, useApi, useWrite } from './api'
-import type { Change, DocumentRecord, Job, Metadata, Run, Tender, Upload } from './api'
+import type { Change, DocumentRecord, Job, LocalHealth, Metadata, Run, Tender, Upload } from './api'
 import { Badge, Empty, FilterTabs, human, label, Modal, PageHeading, Problem, Section, Skeleton, statusTone, TextLink, useToast } from './ui'
 import { RegisterDialog } from './registration'
 
@@ -171,7 +171,7 @@ function ResultView({doc, run, goPage, tab}: {doc: DocumentRecord; run: Run; goP
   </div>
 }
 
-function AnalysisWorkspace({id}: {id: string}) {
+function AnalysisWorkspace({id, demo = false}: {id: string; demo?: boolean}) {
   const details = useApi<DocumentRecord>(`/documents/${id}`)
   const runs = useApi<Run[]>(`/analysis/${id}/runs`)
   const [params, setParams] = useSearchParams()
@@ -212,15 +212,15 @@ function AnalysisWorkspace({id}: {id: string}) {
     }
   }, [cache, completed, id, job.error, jobFailure])
   return <><PageHeading title="Analyze Document" subtitle={doc?.original_filename || 'Review a saved PDF and its extracted evidence.'}
-    action={<Link className="button" to="/analyze"><Plus size={15} />Replace PDF</Link>} />
+    action={demo ? <Link className="button" to="/analyze">Sample analysis</Link> : <Link className="button" to="/analyze"><Plus size={15} />Replace PDF</Link>} />
     {details.isPending ? <Skeleton /> : details.error ? <Problem error={details.error} /> : doc &&
       <div className="stack"><div className="panel panel-body spread"><div className="actions">
         <FileText size={18} /><strong>{doc.original_filename}</strong><Badge>{doc.pages} pages</Badge>
         <Badge>{Math.max(1, Math.round(doc.size / 1024))} KB</Badge>{initialUpload?.duplicate && <Badge tone="blue">Duplicate upload</Badge>}
-      </div><div className="actions">
+      </div>{!demo && <div className="actions">
         <button className="button primary" disabled={running || start.isPending} onClick={() => process({})}><ScanLine size={16} />Analyze with AI</button>
         {!!runs.data?.length && <button className="button" disabled={running || start.isPending} onClick={() => process({reprocess: true})}>Reprocess saved PDF</button>}
-      </div></div>
+      </div>}</div>
       {(running || start.isPending) && <div className="panel panel-body analysis-progress">
         <div className="spread" role="status"><strong>{job.data?.stage || 'Starting local analysis…'}</strong>
           {job.data?.elapsed_seconds != null && <span className="mono muted">{Math.floor(job.data.elapsed_seconds)}s elapsed</span>}</div>
@@ -253,7 +253,44 @@ function AnalysisWorkspace({id}: {id: string}) {
 
 export function Analyze() {
   const {id} = useParams()
-  return id ? <AnalysisWorkspace key={id} id={id} /> : <><PageHeading title="Analyze Document" subtitle="Upload a tender or corrigendum to extract and review supporting evidence." /><UploadZone /></>
+  const health = useApi<LocalHealth>('/health')
+  if (health.isPending) return <><PageHeading title="Analyze Document" /><Skeleton /></>
+  const demo = health.data?.demo
+  return id ? <AnalysisWorkspace key={id} id={id} demo={demo} /> : <>
+    <PageHeading title="Analyze Document" subtitle={demo ? 'Explore the fictional tender and its supporting evidence.' : 'Upload a tender or corrigendum to extract and review supporting evidence.'} />
+    {demo ? <DemoAnalysis enabled={health.data?.model_ready === true} /> : <UploadZone />}
+  </>
+}
+
+type SampleResult = {
+  model: string; review_required: string[]
+  evidence: Record<string, {value: string; quote: string; page: number}>
+}
+
+function DemoAnalysis({enabled}: {enabled: boolean}) {
+  const analysis = useWrite<SampleResult, Record<string, never>>('/demo/analyze')
+  return <Section title="Campus IT Support Services">
+    <div className="panel-body stack">
+      <div className="actions">
+        <Link className="button primary" to="/analyze/1">Open saved analysis</Link>
+        {enabled && <button className="button" disabled={analysis.isPending} onClick={() => analysis.mutate({})}>
+          {analysis.isPending ? 'Analyzing sample…' : 'Analyze fictional sample with Groq'}
+        </button>}
+      </div>
+      {analysis.isPending && <p role="status">Checking the extracted values against the fictional tender.</p>}
+      {analysis.error && <Problem error={analysis.error} />}
+      {analysis.data && <div className="stack" aria-live="polite">
+        <p className="muted">{analysis.data.model}</p>
+        {Object.entries(analysis.data.evidence).map(([field, evidence]) => <div key={field}>
+          <strong>{label(field)}</strong><blockquote>{evidence.quote}</blockquote>
+          <TextLink to={`/analyze/1?page=${evidence.page}`}>View page {evidence.page}</TextLink>
+        </div>)}
+        {analysis.data.review_required.length > 0 && <p className="review-note">
+          Requires review · {analysis.data.review_required.map(label).join(', ')}
+        </p>}
+      </div>}
+    </div>
+  </Section>
 }
 
 export function Documents({tenderId}: {tenderId?: number}) {

@@ -298,3 +298,25 @@ test('theme persists and all workspace views fit desktop, tablet, and mobile', a
     }
   }
 })
+test('first-time visitors can complete and restart the six-step tour', async ({page}) => {
+  await page.goto('/')
+  await expect(page.getByRole('heading', {name: 'Welcome to TenderLens'})).toBeVisible()
+  await page.getByRole('button', {name: 'Start tour'}).click()
+  const tour = page.getByRole('complementary', {name: 'Product tour'})
+  await expect(tour).toContainText('Step 1 of 6')
+  await tour.getByRole('button', {name: 'Next'}).click()
+  await expect(page).toHaveURL(/\/analyze$/)
+  await tour.getByRole('button', {name: 'Back'}).click()
+  for (let step = 1; step < 6; step++) {
+    await tour.getByRole('button', {name: 'Next'}).click()
+  }
+  await expect(tour).toContainText('Step 6 of 6')
+  await tour.getByRole('button', {name: 'Finish'}).click()
+  await page.goto('/')
+  await expect(page.getByRole('heading', {name: 'Welcome to TenderLens'})).toHaveCount(0)
+  await page.getByRole('link', {name: 'Help Center', exact: true}).click()
+  await page.getByRole('button', {name: 'Restart tour'}).click()
+  await expect(tour).toContainText('Step 1 of 6')
+  await tour.getByRole('button', {name: 'Skip tour'}).click()
+  await expect(tour).toHaveCount(0)
+})

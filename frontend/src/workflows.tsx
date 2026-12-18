@@ -5,7 +5,7 @@ import { format, formatDistanceToNow, isValid, parseISO } from 'date-fns'
 import { useApi, useWrite } from './api'
 import { AmendmentReassessment, ImpactPanel } from './amendment-impact'
 import type { Impact } from './amendment-impact'
-import type { Alert, Amendment, Decision, Task, Tender } from './api'
+import type { Alert, Amendment, Decision, LocalHealth, Task, Tender } from './api'
 import { Badge, Citation, Empty, FilterTabs, human, label, Modal, PageHeading, Problem, Section, Skeleton, statusTone, useFilter, useToast } from './ui'
 
 const amendmentFilters = {
@@ -48,6 +48,7 @@ function impact(seconds: number | null) {
 }
 
 function AmendmentCard({row}: {row: Amendment}) {
+  const demo = useApi<LocalHealth>('/health').data?.demo
   const [decision, setDecision] = useState<'apply' | 'reject' | null>(null)
   const [expanded, setExpanded] = useState(false)
   const preview = useApi<Impact>(`/amendments/${row.id}/impact`, expanded)
@@ -76,12 +77,14 @@ function AmendmentCard({row}: {row: Amendment}) {
       <details className="source-details" onToggle={event => setExpanded(event.currentTarget.open)}>
         <summary>Impact analysis</summary>
         {expanded && (preview.isPending ? <Skeleton /> : preview.error ? <Problem error={preview.error} /> :
-          preview.data && <ImpactPanel amendmentId={row.id} data={preview.data} pending={pending} />)}
+          preview.data && <ImpactPanel amendmentId={row.id} data={preview.data} pending={pending && !demo} />)}
         {expanded && row.application_status === 'applied' && <AmendmentReassessment amendmentId={row.id} />}
       </details>
       {pending && <div className="actions"><Link className="button" to={`/analyze/${row.document_id}?page=${row.source_page || 1}`}>View source</Link>
-        <button className="button" onClick={() => setDecision('reject')}>Reject</button>
-        <button className="button primary" disabled={!actionable} onClick={() => setDecision('apply')}><Check size={15} />Apply amendment</button></div>}
+        {demo ? <span className="muted">Approval and rejection are available in the local workspace.</span> : <>
+          <button className="button" onClick={() => setDecision('reject')}>Reject</button>
+          <button className="button primary" disabled={!actionable} onClick={() => setDecision('apply')}><Check size={15} />Apply amendment</button>
+        </>}</div>}
     </div>
     {decision && <AcceptDecision row={row} decision={decision} preview={preview.data} close={() => setDecision(null)} />}
   </article>

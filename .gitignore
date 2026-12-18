@@ -21,6 +21,7 @@ __pycache__/
 
 # Local development, operating data and credentials
 /.publication/
+/.vercel/
 /backup_*/
 **/backup/
 **/backups/

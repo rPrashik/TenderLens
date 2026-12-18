@@ -5,7 +5,7 @@ import type { ColumnDef, SortingState, VisibilityState } from '@tanstack/react-t
 import { Link, useSearchParams } from 'react-router-dom'
 import { format } from 'date-fns'
 import { useApi } from './api'
-import type { DashboardData, Tender } from './api'
+import type { DashboardData, LocalHealth, Tender } from './api'
 import { RegisterDialog } from './registration'
 import { Badge, Empty, human, label, PageHeading, Problem, Section, Skeleton, TextLink } from './ui'
 import type { AssessmentSummary } from './assessment'
@@ -138,6 +138,7 @@ export function Dashboard() {
 
 export function Watchlist({registered = false}: {registered?: boolean}) {
   const rows = useApi<Tender[]>('/tenders')
+  const demo = useApi<LocalHealth>('/health').data?.demo
   const [params, setParams] = useSearchParams()
   const [query, setQuery] = useState('')
   const [register, setRegister] = useState(params.has('register'))
@@ -152,7 +153,7 @@ export function Watchlist({registered = false}: {registered?: boolean}) {
   }
   return <><PageHeading title={registered ? 'Registered Tenders' : 'Watchlist'}
     subtitle={registered ? 'Review and maintain the local tender register.' : 'Monitor submission deadlines, amendments and outstanding work.'}
-    action={<button className="button primary" onClick={() => setRegister(true)}><Plus size={16} />Register tender</button>} />
+    action={!demo && <button className="button primary" onClick={() => setRegister(true)}><Plus size={16} />Register tender</button>} />
     <section className="panel">
       <div className="toolbar">
         <label className="search-field"><Search size={15} /><input aria-label="Search tenders" placeholder="Tender ID or title" value={query} onChange={event => setQuery(event.target.value)} /></label>
@@ -162,7 +163,7 @@ export function Watchlist({registered = false}: {registered?: boolean}) {
       </div>
       {rows.isPending ? <Skeleton /> : rows.error ? <Problem error={rows.error} /> : <TenderTable rows={filtered} />}
     </section>
-    {register && <RegisterDialog open={register} onOpenChange={setRegister} />}
+    {register && !demo && <RegisterDialog open={register} onOpenChange={setRegister} />}
   </>
 }
 

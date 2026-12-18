@@ -68,7 +68,7 @@ export type DashboardData = {
   ready: number; conflicts: number; shortened: number; overdue: number; tenders: Tender[]; upcoming: Tender[]
   recent: { label: string; detail: string; at: string; path: string }[]
 }
-export type LocalHealth = { available: boolean; model_ready: boolean; model: string }
+export type LocalHealth = { available: boolean; model_ready: boolean; model: string; demo?: boolean }
 
 export async function request<T>(path: string, method = 'GET', body?: unknown): Promise<T> {
   const form = body instanceof FormData

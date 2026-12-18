@@ -1,9 +1,10 @@
-import { Bell, Building2, CalendarCheck, ChevronRight, CircleGauge, ClipboardList, Clock3, FileSearch, Files, GitPullRequest, LayoutGrid, Menu, Moon, PanelLeftClose, PanelLeftOpen, Plus, Search, Sun, X } from 'lucide-react'
+import { Bell, Building2, CalendarCheck, ChevronRight, CircleGauge, CircleHelp, ClipboardList, Clock3, FileSearch, Files, GitPullRequest, LayoutGrid, Menu, Moon, PanelLeftClose, PanelLeftOpen, Plus, Search, Sun, X } from 'lucide-react'
 import { Suspense, useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useApi } from './api'
 import type { DashboardData, DocumentRecord, LocalHealth, Tender } from './api'
 import { Modal, Skeleton } from './ui'
+import { Onboarding } from './onboarding'
 
 const groups = [
   { title: 'Overview', items: [
@@ -26,6 +27,7 @@ const groups = [
   { title: 'History', items: [
     { to: '/history', label: 'Amendment History', icon: Clock3 },
     { to: '/documents', label: 'Document History', icon: Files },
+    { to: '/help', label: 'Help Center', icon: CircleHelp },
   ] },
 ] as const
 
@@ -119,7 +121,7 @@ export function Shell() {
       </div>)}</nav>
       <div className="sidebar-footer">
         <div className="ai-status" title={ai?.model_ready ? 'Local Ollama model is ready' : 'Local model unavailable'}>
-          <CircleGauge size={17} /><span><strong>Local AI</strong><small>{!ai ? 'Checking model…' : ai.model_ready ? ai.model : ai.available ? 'Model not installed' : 'Ollama offline'}</small></span>
+          <CircleGauge size={17} /><span><strong>{ai?.demo ? 'Demo AI' : 'Local AI'}</strong><small>{!ai ? 'Checking model…' : ai.model_ready ? ai.model : ai.demo ? 'Saved sample results' : ai.available ? 'Model not installed' : 'Ollama offline'}</small></span>
           <i className={ai?.model_ready ? 'online' : ''} />
         </div>
         <label className="theme-control"><Sun size={15} /><span>Theme</span>
@@ -137,10 +139,14 @@ export function Shell() {
           <button className="global-search" onClick={() => setSearch(true)} aria-label="Search tenders and documents"><Search size={16} /><span>Search workspace</span><kbd>Ctrl K</kbd></button>
           <button className="icon-button" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} onClick={() => setTheme(dark ? 'light' : 'dark')}>{dark ? <Sun size={18} /> : <Moon size={18} />}</button>
           <Link to="/alerts" className="icon-button bell" aria-label={`Alerts, ${stats?.unread || 0} unread`}><Bell size={18} />{!!stats?.unread && <i />}</Link>
-          {current.to !== '/' && current.to !== '/analyze' && <Link to="/analyze" className="button primary upload-link" aria-label="Upload PDF"><Plus size={17} /><span>Upload PDF</span></Link>}
+          {!ai?.demo && current.to !== '/' && current.to !== '/analyze' && <Link to="/analyze" className="button primary upload-link" aria-label="Upload PDF"><Plus size={17} /><span>Upload PDF</span></Link>}
         </div>
       </header>
-      <main id="workspace" tabIndex={-1}><Suspense fallback={<Skeleton />}><Outlet /></Suspense></main>
+      <main id="workspace" tabIndex={-1}>
+        {ai?.demo && <div className="demo-banner"><strong>Fictional workspace</strong> <span>Read-only demo. Use localhost to upload, edit or approve.</span></div>}
+        <Onboarding demo={!!ai?.demo} />
+        <Suspense fallback={<Skeleton />}><Outlet /></Suspense>
+      </main>
     </div>
     <Modal open={search} onOpenChange={setSearch} title="Search workspace" description="Find a registered tender or saved PDF.">
       <input className="search-modal-input" aria-label="Search term" placeholder="Tender title, ID, organization or filename" value={query} onChange={event => setQuery(event.target.value)} />
